@@ -1,7 +1,7 @@
 program
 const express = require("express");
 const { graphqlHTTP } = require("express-graphql");
-const { buildSchema } = require("graphql");
+const { buildSchema } = require("./node_modules/graphql");
 
 // GraphQL schema
 const schema = buildSchema(`
